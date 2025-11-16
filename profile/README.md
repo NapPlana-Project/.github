@@ -26,8 +26,8 @@ _logo artwork by: [芋泥雪糕喵](https://www.mihuashi.com/profiles/155732?rol
   
   - 已部署在[napplana.net](napplana.net)
 
-- NapArona.NET
+- NapArona
 
-  -  基于.NET的QQ官方机器人开发框架
+  -  基于.NET的QQ机器人开发框架，提供Host端和插件开发SDK
  
-  -  短期内还没做
+  -  短期内还没做完
